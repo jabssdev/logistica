@@ -58,3 +58,7 @@ composer ci:check    # formato, tipos, análisis estático y pruebas
 Cada tarea se desarrolla en su propia rama, con [Conventional Commits](https://www.conventionalcommits.org/es/v1.0.0/), y se integra en `main` mediante un Pull Request.
 
 Uso asistentes de IA como apoyo para documentar y programar. Reviso y entiendo cada cambio antes de integrarlo.
+
+## Licencia
+
+Distribuido bajo la [licencia MIT](LICENSE).
