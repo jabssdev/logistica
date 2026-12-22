@@ -17,7 +17,7 @@ En una empresa de transporte, las áreas dependen unas de otras: el avance de un
 
 ## Arquitectura
 
-La aplicación será un monolito modular organizado por dominios. Las decisiones y sus alternativas están en los [registros de arquitectura](docs/adr/README.md).
+La aplicación será un monolito modular organizado por dominios. El [mapa de dominios](docs/domains/README.md) define sus límites, y las decisiones y alternativas están en los [registros de arquitectura](docs/adr/README.md).
 
 ## Instalación
 
